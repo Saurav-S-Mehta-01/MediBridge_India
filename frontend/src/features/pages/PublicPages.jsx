@@ -12,6 +12,7 @@ import {
   Eyebrow,
   Photo,
 } from "../../components/ui/Primitives.jsx";
+import "./PublicPages.css";
 
 export function PublicPage() {
   const location = useLocation();
