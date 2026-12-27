@@ -18,6 +18,7 @@ import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext.jsx";
 import { api, withCsrf } from "../../services/api.js";
 import { Eyebrow } from "../../components/ui/Primitives.jsx";
+import "./PortalShell.css";
 
 const definitions = {
   patient: {
