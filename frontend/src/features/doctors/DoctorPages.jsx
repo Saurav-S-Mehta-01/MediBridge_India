@@ -8,6 +8,7 @@ import {
   Eyebrow,
   Photo,
 } from "../../components/ui/Primitives.jsx";
+import "../directory/DirectoryPages.css";
 
 export function DoctorsPage() {
   const [search, setSearch] = useState("");
