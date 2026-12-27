@@ -7,6 +7,7 @@ import { z } from "zod";
 import { Button, Eyebrow, Photo } from "../../components/ui/Primitives.jsx";
 import { useAuth } from "../../context/AuthContext.jsx";
 import { useNavigate } from "react-router-dom";
+import "./AuthPage.css";
 
 const loginSchema = z.object({
   email: z.string().email("Enter a valid email address."),
