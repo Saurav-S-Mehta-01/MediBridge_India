@@ -1,5 +1,6 @@
 import { ArrowUpRight, Check, ChevronDown, CircleAlert } from "lucide-react";
 import { Link } from "react-router-dom";
+import "./Primitives.css";
 
 const photos = {
   "photo-1586773860418-d37222d8fce3": "hospital-exterior.jpg",
