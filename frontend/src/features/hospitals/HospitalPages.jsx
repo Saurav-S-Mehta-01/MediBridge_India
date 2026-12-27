@@ -10,6 +10,7 @@ import {
   Photo,
   SelectField,
 } from "../../components/ui/Primitives.jsx";
+import "../directory/DirectoryPages.css";
 
 export function HospitalsPage() {
   const [params, setParams] = useSearchParams();
