@@ -2,6 +2,7 @@ import { useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Link, NavLink, Outlet } from "react-router-dom";
 import { Button } from "../ui/Primitives.jsx";
+import "./SiteLayout.css";
 
 const navLinks = [
   { to: "/hospitals", label: "Hospitals" },
