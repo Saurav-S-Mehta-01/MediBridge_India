@@ -27,6 +27,7 @@ import {
   SectionHeading,
   SelectField,
 } from "../../components/ui/Primitives.jsx";
+import "./HomePage.css";
 
 const specialtyIcons = [
   HeartPulse,
